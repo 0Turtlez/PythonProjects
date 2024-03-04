@@ -2,7 +2,9 @@
 
 age = int(input("How old are you?: "))
 
-if age >= 18:
+if age == 20:
+    print("You are the same age as me :)!")
+elif age >= 18:
     print("You are an adult!")
 elif age < 0:
     print("How are you typing this!?!?")
